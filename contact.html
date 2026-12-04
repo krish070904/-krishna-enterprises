@@ -1,11 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=https://krishnaenterprisesnashik.com/index.html#contact">
-  <title>Redirecting...</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="/images/favicon/favicon.ico">
+  <title>Contact Us | Krishna Enterprises — Nashik</title>
+  <meta name="description" content="Get in touch with Krishna Enterprises in Nashik for precision CNC manufacturing, custom fixtures, and machinery maintenance quotes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="site.css">
 </head>
+
 <body>
-  <p>If you are not redirected automatically, please click <a href="https://krishnaenterprisesnashik.com/index.html#contact">here</a>.</p>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html">KRISHNA ENTERPRISES</a>
+      <button type="button" class="site-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+      <nav aria-label="Main navigation">
+        <ul class="site-nav" id="siteNav">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#products">Services</a></li>
+          <li><a href="index.html#team">Team</a></li>
+          <li><a href="index.html#projects">Clients</a></li>
+          <li><a href="Products.html">Products</a></li>
+          <li><a href="contact.html" class="site-nav__cta active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <span class="page-hero__eyebrow">Get in Touch</span>
+      <h1 class="page-hero__title">We're Here to Assist You</h1>
+      <p class="page-hero__subtitle">Request a quote, share engineering drawings, or schedule an on-site consultation with our Nashik team.</p>
+    </div>
+  </section>
+
+  <main class="content-section">
+    <div class="content-container">
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">Send an Inquiry</span>
+          <h2 class="section-title">Request a Quote or Consultation</h2>
+          <form id="contactForm" action="mailto:krishna.wable@krishnaenterprisesnashik.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label class="form-label" for="name">Name <span>*</span></label>
+              <input class="form-control" type="text" id="name" name="Name" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address <span>*</span></label>
+              <input class="form-control" type="email" id="email" name="Email" placeholder="name@company.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number <span>*</span></label>
+              <input class="form-control" type="tel" id="phone" name="Phone" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message / Part Requirements</label>
+              <textarea class="form-control" id="message" name="Message" placeholder="Tell us about your component, quantity, material, or service needs..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">
+              <i class="fas fa-paper-plane"></i> Submit Inquiry
+            </button>
+          </form>
+        </div>
+
+        <aside class="info-panel">
+          <div class="info-panel__block">
+            <h3>Get in Touch</h3>
+            <p class="info-panel__item">
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:krishna.wable@krishnaenterprisesnashik.com">krishna.wable@krishnaenterprisesnashik.com</a>
+            </p>
+            <p class="info-panel__item">
+              <i class="fas fa-phone"></i>
+              <a href="tel:+919623082674">+91 9623082674</a>
+            </p>
+          </div>
+
+          <div class="info-panel__block">
+            <h3>Location</h3>
+            <p class="info-panel__item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Nashik, Maharashtra, India</span>
+            </p>
+          </div>
+
+          <div class="info-panel__block">
+            <h3>Working Hours</h3>
+            <table class="hours-table">
+              <tr><td>Monday</td><td>9:00am – 10:00pm</td></tr>
+              <tr><td>Tuesday</td><td>9:00am – 10:00pm</td></tr>
+              <tr><td>Wednesday</td><td>9:00am – 10:00pm</td></tr>
+              <tr><td>Thursday</td><td>9:00am – 10:00pm</td></tr>
+              <tr><td>Friday</td><td>9:00am – 10:00pm</td></tr>
+              <tr><td>Saturday</td><td>9:00am – 6:00pm</td></tr>
+              <tr><td>Sunday</td><td>9:00am – 12:00pm</td></tr>
+            </table>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__grid">
+      <div class="site-footer__logo">
+        <img src="images/logo.png" alt="Krishna Enterprises Logo" loading="lazy">
+        <p>Your Trusted Partner in Precision Manufacturing</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="site-footer__links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#products">Services</a></li>
+          <li><a href="Products.html">Products Catalog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__contact">
+        <h3>Contact Us</h3>
+        <p><i class="fas fa-phone"></i> +91 9623082674</p>
+        <p><i class="fas fa-envelope"></i> krishna.wable@krishnaenterprisesnashik.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Nashik, Maharashtra, India</p>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <div class="site-footer__social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com/krishna_enterprises_ofcl" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">&copy; 2026 Krishna Enterprises. All Rights Reserved.</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobileNavToggle');
+      var nav = document.getElementById('siteNav');
+      if (btn && nav) btn.addEventListener('click', function () { nav.classList.toggle('open'); });
+    })();
+  </script>
 </body>
+
 </html>
